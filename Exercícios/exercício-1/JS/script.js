@@ -8,7 +8,7 @@ botaoAtualizar.addEventListener('click', function () {
   const cidade = 'Santana do Campestre'
 
   const textoApresentacao =
-    'Olá, meu nome é ${nome}, tenho ${idade} anos, estudo no ${curso} e moro em ${cidade}.'
+    `Olá, meu nome é ${nome}, tenho ${idade} anos, estudo no ${curso} e moro em ${cidade}.`
 
   apresentacao.textContent = textoApresentacao
 })

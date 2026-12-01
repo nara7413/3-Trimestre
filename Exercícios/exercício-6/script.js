@@ -2,8 +2,8 @@ const botaoConverter = document.getElementById('btnConverter')
 const resultado = document.getElementById('resultado')
 
 function converterTemperatura(celsius) {
-  const fahrenheit = (celsius * 9) / 5 + 32
-  return fahrenheit
+  const fahrenheit = (celsius * 9) / 5 + 32;
+  return fahrenheit;
 }
 
 botaoConverter.addEventListener('click', function () {
@@ -16,7 +16,7 @@ botaoConverter.addEventListener('click', function () {
   }
 
   const celsius = Number(campoCelsius)
-  const fahrenheit = converterTemperatura(celsius)
+  const fahrenheit = converterTemperatura(celsius);
 
   resultado.textContent = `${celsius} ºC equivalem a ${fahrenheit.toFixed(1)} ºF`
   resultado.classList.add('success')

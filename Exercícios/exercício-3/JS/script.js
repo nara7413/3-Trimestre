@@ -2,8 +2,8 @@ const botaoVerificar = document.getElementById('btnVerificar')
 const mensagem = document.getElementById('mensagem')
 
 botaoVerificar.addEventListener('click', function () {
-  const campoIdade = document.getElementById('idade').ariaValue
-  mensagem.className = 'mensagem'
+  const campoIdade = document.getElementById('idade').value
+  mensagem.className = 'messagem'
 
   //Validação com base em valor falsy: string vazia é avaliada como false.
   if (!campoIdade) {
